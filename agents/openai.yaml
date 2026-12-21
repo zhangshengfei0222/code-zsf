@@ -1,0 +1,4 @@
+interface:
+  display_name: "code-zsf"
+  short_description: "管理 Python 和 MATLAB 科研项目，记录代码变更与实验过程"
+  default_prompt: "用 $code-zsf 按项目现有约定完成以下科研代码任务，说明实际改动和验证情况。"

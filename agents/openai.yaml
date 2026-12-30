@@ -1,4 +1,4 @@
 interface:
   display_name: "code-zsf"
-  short_description: "管理科研项目、隔离测试和阶段归档，按任务搭配专业技能"
-  default_prompt: "用 $code-zsf 管理本次科研任务，主动选择并使用适用的专业技能，在回复末尾列出实际使用的技能名称。"
+  short_description: "管理科研项目与实验，按任务搭配专业技能，核验结果并追溯来源"
+  default_prompt: "用 $code-zsf 管理本次科研任务，主动搭配专业技能。写或改代码前说明分工，新增文件时告知目录、文件名和预计结果位置。交付时说明验证依据，末尾列出实际使用的技能。"
